@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Après achat du domaine, ajoutez la ligne suivante avec l'URL absolue :
+# Sitemap: https://VOTRE-DOMAINE/sitemap.xml
