@@ -34,7 +34,8 @@ Déjà en place :
 - title et meta description ciblés « assurance à Salé / Laayayda »
 - balises Open Graph et Twitter avec image de partage 1200 × 630
 - canonical et données structurées `InsuranceAgency` + `FAQPage` (JSON-LD)
-- section FAQ visible (5 questions) — le contenu existait dans le JS mais n'était pas affiché
+- section FAQ visible (9 questions) — le contenu existait dans le JS mais n'était pas affiché
+- mots-clés locaux et partenaires intégrés naturellement : assurance à Salé, assurance au Maroc, SanlamAllianz, Barid Cash (Al Barid Cash), Lana Cash (LanaCash), NARSA, Western Union, MoneyGram, Ria
 - `robots.txt`, `sitemap.xml`, favicons PNG, images en `srcset` + `loading="lazy"`
 - un seul H1, hiérarchie de titres propre, `alt` sur toutes les images
 
