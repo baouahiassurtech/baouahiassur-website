@@ -36,7 +36,7 @@ Déjà en place :
 2. Créer un `sitemap.xml` à la racine avec l'URL absolue, puis ajouter `Sitemap: ...` dans `robots.txt`.
 3. Déployer en HTTPS et vérifier l'indexation dans Google Search Console.
 4. Créer / compléter la fiche Google Business Profile avec exactement le même nom, adresse et téléphone (NAP), les horaires et des photos. Demander des avis clients : c'est le levier n°1 pour les recherches locales.
-5. Ne pas publier `../v4.html` (ancienne copie) : seul le contenu de `V4/` doit être en ligne.
+5. Ne pas ajouter l'ancienne copie `v4.html` (hors de ce dossier) : ce dépôt contient déjà la version à publier.
 
 ## Améliorations recommandées ensuite
 
